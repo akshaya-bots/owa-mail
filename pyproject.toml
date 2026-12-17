@@ -1,0 +1,15 @@
+[project]
+name = "owa-mail"
+version = "0.1.0"
+description = "Read, sort and draft Microsoft 365 mail through Outlook web's own service calls in your signed-in browser"
+requires-python = ">=3.13"
+dependencies = [
+    "playwright>=1.64.1",
+]
+
+[project.scripts]
+owa-mail = "owa_mail.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
